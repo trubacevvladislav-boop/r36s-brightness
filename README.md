@@ -1,6 +1,6 @@
 # R36S Boot Brightness
 
-[Open the app](https://r36s.grifi.ru/) · [Download the offline HTML](https://github.com/trubacevvladislav-boop/r36s-brightness/raw/refs/heads/main/index.html)
+[Open the app](https://trubacevvladislav-boop.github.io/r36s-brightness/) · [Download the offline HTML](https://github.com/trubacevvladislav-boop/r36s-brightness/raw/refs/heads/main/index.html)
 
 Adjust the initial PWM backlight level of a matching ArkOS4Clone DTB. Russian and English. No installation, external scripts or DTB uploads. The setting is fixed and does not track later menu changes.
 
@@ -16,7 +16,7 @@ Cold boot verified on one R36S-V20 (2025-05-18, batch 2551), Clone Type 1 Panel 
 
 ## Русский
 
-[Открыть страницу](https://r36s.grifi.ru/). Выберите RU, если интерфейс открылся на английском. Обязательно сохраните оригинал на компьютере. При проблемах верните его на BOOT с заменой. Утилита не меняет карту сама.
+[Открыть страницу](https://trubacevvladislav-boop.github.io/r36s-brightness/). Выберите RU, если интерфейс открылся на английском. Обязательно сохраните оригинал на компьютере. При проблемах верните его на BOOT с заменой. Утилита не меняет карту сама.
 
 SHA-256 (index.html) 
 `fc4d6f2c5e940a5dda4cd09ae8f11ee2d48d5d6e548eb1300517dbfa529335fc`
